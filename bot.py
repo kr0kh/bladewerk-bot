@@ -7,8 +7,8 @@ from aiogram.filters import CommandStart, Command
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 
-TOKEN = "8954079593:AAFlVlmxR49t-oiVNKkXUKX1GeQZRm6kAIU"
-ADMIN_ID = 679231861  # сюда вставь свой Telegram ID
+TOKEN = "YOUR_BOT_TOKEN"
+ADMIN_ID = 123456789  # сюда вставь свой Telegram ID
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
